@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contraception</title>
+
+    <style>
+        :root {
+            --primary: #4CAF50;
+            --background: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-dark: #222;
+            --text-light: #555;
+        }
+
+        /* DARK MODE THEME */
+        .dark-mode {
+            --primary: #8be28b;
+            --background: #1e1e1e;
+            --card-bg: #2a2a2a;
+            --text-dark: #f5f5f5;
+            --text-light: #cccccc;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            padding: 30px;
+            color: var(--text-dark);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        h1 {
+            color: var(--primary);
+        }
+
+        .content-box {
+            background: var(--card-bg);
+            padding: 25px;
+            margin-top: 20px;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        p, li {
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 14px;
+        }
+
+        .sources {
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="index.html">← Back to Home</a>
+
+<h1>Contraception</h1>
+
+<div class="content-box">
+    <p>Contraception helps prevent unplanned pregnancies and can also reduce the risk of sexually transmitted infections (STIs). Understanding the different options allows young people to choose what works best for their body, lifestyle, and comfort level. Learning about contraception also helps reduce fear, misinformation, and pressure in relationships.</p>
+
+    <ul>
+        <li><strong>Condoms:</strong>  
+            Condoms create a physical barrier that prevents semen, vaginal fluids, and blood from being exchanged during sex. They are the only contraception method that also protects against STIs, which makes them especially important for young people. When used correctly every time, condoms are highly effective at preventing pregnancy. They are easy to access, affordable, and available without a prescription. Condoms also come in different sizes and materials to improve comfort and fit.
+        </li>
+
+        <li><strong>Birth control pills:</strong>  
+            The pill works by releasing hormones that stop ovulation, which prevents pregnancy from occurring. It must be taken daily around the same time to work effectively, which requires consistency and routine. The pill does not protect against STIs, so many people choose to use it together with condoms for extra safety. Some pills can also help regulate periods, reduce acne, or ease menstrual pain. A doctor or nurse can help decide which type of pill is suitable for each person.
+        </li>
+
+        <li><strong>Implants:</strong>  
+            The contraceptive implant is a small, flexible rod placed under the skin of the upper arm. It slowly releases hormones that prevent pregnancy for up to three years, making it one of the most effective long‑acting options. Once inserted, it requires no daily action, which is helpful for people who prefer low‑maintenance contraception. The procedure is quick and usually done at a clinic or GP. It can be removed at any time if someone wants to stop using it or switch methods.
+        </li>
+
+        <li><strong>IUDs:</strong>  
+            An IUD (intrauterine device) is a small, T‑shaped device placed inside the uterus by a trained doctor or nurse. Copper IUDs contain no hormones and can last up to 10 years, while hormonal IUDs release small amounts of hormones and last 3–5 years. Both types are extremely effective and require very little maintenance once inserted. Some people experience cramping or spotting at first, but these usually settle over time. IUDs are a good option for those who want long‑term protection without daily effort.
+        </li>
+
+        <li><strong>Emergency contraception:</strong>  
+            Emergency contraception can be used after unprotected sex or when a condom breaks. It works best when taken as soon as possible, ideally within 24 hours, but can still be effective for several days depending on the type. It does not cause an abortion and does not harm an existing pregnancy. Emergency contraception is not meant to replace regular contraception because it is less effective than ongoing methods. It is available at pharmacies, clinics, and some GP practices.
+        </li>
+
+        <li><strong>Abstinence:</strong>  
+            Abstinence means choosing not to have sex, and it is the only method that is 100% effective at preventing pregnancy and STIs. Some young people choose abstinence until they feel emotionally ready or until they find a relationship where they feel safe and respected. It can also be a temporary choice during times of stress or uncertainty. Abstinence does not mean avoiding relationships — it simply means setting boundaries that feel right for the individual. Education helps young people understand that this is a valid and healthy option.
+        </li>
+    </ul>
+
+    <div class="sources">
+        <strong>Sources:</strong><br>
+        • Family Planning NSW: https://www.fpnsw.org.au<br>
+        • Health Direct Australia: https://www.healthdirect.gov.au/contraception<br>
+        • SHINE SA Sexual Health: https://www.shinesa.org.au
+    </div>
+</div>
+
+<script>
+    /* AUTO‑LOAD DARK MODE BASED ON HOMEPAGE SETTING */
+    if (localStorage.getItem("darkMode") === "enabled") {
+        document.body.classList.add("dark-mode");
+    }
+</script>
+
+</body>
+</html>
